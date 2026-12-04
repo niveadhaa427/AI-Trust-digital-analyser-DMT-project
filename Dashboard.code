@@ -1,0 +1,9 @@
+SOURCE CODE
+The following listing is an excerpt of the main source file of the monitoring dashboard. It shows the module header, the imports, the application set-up and the first page routes of the server; the remaining page routes, the legacy JSON interface, the repository management interface with the consent check for test execution, the error handlers and the entry point follow the same pattern.
+
+Dashboard/run.py
+
+from app import create_app
+app=create_app()
+if __name__=="__main__":
+    app.run(debug=True, host="127.0.0.1", port=5000)
